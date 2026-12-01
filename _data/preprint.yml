@@ -35,26 +35,6 @@ main:
     website: "https://rubric4setwise.github.io"
     hf_daily_rank: 2
     hf_daily_url: "https://huggingface.co/papers/date/2026-07-23"
-  - title: "From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search"
-    bibtex: |
-      @article{liu2026proprietary,
-        title={From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search},
-        author={Liu, Junlin and Chen, Jiangwang and Song, Zixin and Zhou, Shuaiyu and Lv, Chunji and Wu, Hank and Jiang, Kailin and Wu, Jinyang and Yu, Bohan and Zhou, Chenxi},
-        journal={arXiv preprint arXiv:2607.24280},
-        year={2026}
-      }
-    authors: "Junlin Liu, Chunji Lv, Jiangwang Chen, Zixin Song, Shuaiyu Zhou, Xingjian Wu, 🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Jinyang Wu, Bohan yu, Chenxi Zhou, Xiao Yang, Da Zhu, Guanjun Jiang.【2026.07】"
-    conference_short: Preprint
-    conference: Preprint
-    image: "images/paper_overview/MAPD.png"
-    arxiv: "https://arxiv.org/pdf/2607.24280"
-    huggingface_paper: "https://huggingface.co/papers/2607.24280"
-    code: "https://github.com/AaronLiu0702/MAPD"
-    github_repo: "AaronLiu0702/MAPD"
-    internship: "ali,qwen"
-    citations: 6
-    citations_url:
-    website: "" 
   - title: "Can Multimodal Large Language Models Understand OCT?"
     bibtex: |
       @article{fu2026can,

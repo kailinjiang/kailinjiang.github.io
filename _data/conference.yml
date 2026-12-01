@@ -1,4 +1,25 @@
 main:
+  - title: "From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search"
+    bibtex: |
+      @inproceedings{liu2027proprietary,
+        title={From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search},
+        author={Liu, Junlin and Chen, Jiangwang and Song, Zixin and Zhou, Shuaiyu and Lv, Chunji and Wu, Hank and Jiang, Kailin and Wu, Jinyang and Yu, Bohan and Zhou, Chenxi},
+        booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+        year={2027}
+      }
+    authors: "Junlin Liu, Chunji Lv, Jiangwang Chen, Zixin Song, Shuaiyu Zhou, Xingjian Wu, 🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Jinyang Wu, Bohan yu, Chenxi Zhou, Xiao Yang, Da Zhu, Guanjun Jiang.【2026.07】"
+    conference_short: AAAI 2027
+    conference: "<span class='conference-icon'>🏛️</span> The Forty-First AAAI Conference on Artificial Intelligence"
+    image: "images/paper_overview/MAPD.png"
+    arxiv: "https://arxiv.org/pdf/2607.24280"
+    huggingface_paper: "https://huggingface.co/papers/2607.24280"
+    code: "https://github.com/AaronLiu0702/MAPD"
+    github_repo: "AaronLiu0702/MAPD"
+    internship: "ali,qwen"
+    citations: 6
+    citations_url:
+    website: ""
+
   - title: "KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls"
     bibtex: |
       @article{jiang2025kore,
