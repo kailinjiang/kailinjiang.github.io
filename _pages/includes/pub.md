@@ -27,6 +27,14 @@
     <img src="./images/logos/conferences/ACM-MM-2026.png" alt="ACM MM" style="height: 45px; width: auto;">
     <span style="margin-left: 10px; font-size: 20px; font-weight: bold; color: #8B4513;">×1</span>
   </div>
+
+  <div style="display: flex; align-items: center;">
+    <img src="./images/logos/conferences/Scientific_Data.png" alt="Scientific Data" style="height: 45px; width: auto;">
+    <span style="margin-left: 10px; font-size: 20px; font-weight: bold; color: #8B4513;">×1</span>
+  </div>
+
+
+
 </div>
 
 <style>
@@ -170,7 +178,7 @@
 <span class='anchor' id='conference-papers'></span>
 <h2 style="display: flex; align-items: center; justify-content: flex-start; border-left: 4px solid #4285F4; padding-left: 12px; margin-left: -16px; color: #333; flex-wrap: wrap; gap: 12px;">
   <span style="display: flex; align-items: center;">
-    <span>Conference papers</span>
+    <span>Published papers</span>
     <span style="color: #8B4513; font-weight: bold; margin-left: 0.6em;">{{ site.data.conference.main.size }}</span>
   </span>
   <span style="display: flex; align-items: center; gap: 6px; font-size: 0.85em; color: #666; font-weight: normal; margin-left: 1.25em;">
