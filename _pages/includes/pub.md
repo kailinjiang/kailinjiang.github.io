@@ -1,7 +1,7 @@
 # 📝 Publications
 *: Co-First Author, Equal Contribution
 
-<div style="display: grid; grid-template-columns: repeat(5, max-content); justify-content: center; column-gap: 20px; row-gap: 15px;">
+<div style="display: grid; grid-template-columns: repeat(5, max-content); justify-content: start; max-width: 900px; margin-left: auto; margin-right: auto; column-gap: 20px; row-gap: 15px;">
   <div style="display: flex; align-items: center;">
     <img src="./images/logos/conferences/ICLR.png" alt="ICLR" style="width: 150px; height: 45px;">
     <span style="margin-left: 10px; font-size: 20px; font-weight: bold; color: #8B4513;">×3</span>
