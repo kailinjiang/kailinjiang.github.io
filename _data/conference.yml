@@ -30,8 +30,9 @@ main:
       }
     authors: "Li Jiang, Weijun Qin, Huining Li, Qian Li, MingCai Chen, Lizhen Cui, Jiyang Tan, Yuntao Du, 🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Jinhe Bi, Zheyu Zhang.【2026.12】"
     conference_short: Scientific Data
-    conference: "<span class='conference-icon'>📖</span> Scientific Data (Top Journal, IF=9.302)"
+    conference: "<span class='conference-icon'>📖</span> Scientific Data (Top Journal, IF=9.3)"
     image: "images/paper_overview/MMMG.png"
+    arxiv: "https://www.nature.com/articles/s41597-026-08838-0"
     citations: 0
     citations_url:
     website: ""
