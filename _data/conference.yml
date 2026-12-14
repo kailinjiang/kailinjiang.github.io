@@ -20,7 +20,7 @@ main:
     citations_url:
     website: ""
 
-  - title: "A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models"
+  - title: "A Multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models"
     bibtex: |
       @article{jiang2026multidisciplinary,
         title={A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models},
