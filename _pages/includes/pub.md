@@ -28,10 +28,10 @@
     <span style="margin-left: 10px; font-size: 20px; font-weight: bold; color: #8B4513;">×1</span>
   </div>
 
-  <div style="display: flex; align-items: center;">
+  <!-- <div style="display: flex; align-items: center;">
     <img src="./images/logos/conferences/Scientific_Data.png" alt="Scientific Data" style="height: 45px; width: auto;">
     <span style="margin-left: 10px; font-size: 20px; font-weight: bold; color: #8B4513;">×1</span>
-  </div>
+  </div> -->
 
 
 
