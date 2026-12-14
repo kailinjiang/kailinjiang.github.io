@@ -20,6 +20,22 @@ main:
     citations_url:
     website: ""
 
+  - title: "A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models"
+    bibtex: |
+      @article{jiang2026multidisciplinary,
+        title={A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models},
+        author={Jiang, Li and Qin, Weijun and Li, Huining and Li, Qian and Chen, MingCai and Cui, Lizhen and Tan, Jiyang and Du, Yuntao and Jiang, Kailin and Bi, Jinhe and Zhang, Zheyu},
+        journal={Scientific Data},
+        year={2026}
+      }
+    authors: "Li Jiang, Weijun Qin, Huining Li, Qian Li, MingCai Chen, Lizhen Cui, Jiyang Tan, Yuntao Du, 🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Jinhe Bi, Zheyu Zhang.【2026.12】"
+    conference_short: Scientific Data
+    conference: "<span class='conference-icon'>📖</span> Scientific Data (Top Journal, IF=9.302)"
+    image: "images/paper_overview/MMMG.png"
+    citations: 0
+    citations_url:
+    website: ""
+
   - title: "KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls"
     bibtex: |
       @article{jiang2025kore,
