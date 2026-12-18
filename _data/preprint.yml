@@ -1,4 +1,23 @@
 main:
+  - title: "From Relevance to Utility: Yuanbao Search for LLM Agents"
+    bibtex: |
+      @article{lu2026from,
+        title={From Relevance to Utility: Yuanbao Search for LLM Agents},
+        author={Lu, Yu and Zou, Lixin and Xi, Jane and Jiang, Kailin and Xu, Haiming and Qing, Dujun and Chen, Yangqi and Xu, Hui and Xia, Qiaolin and Zhang, Yi and Ma, Qianwen and Zeng, Shuang and Wang, Wen and Zhu, Zuowei and Cheng, Anfeng and Zhu, Fuyong and Li, Reeds and Wang, Hao and Liang, Haijin and Shi, Haibo},
+        journal={arXiv preprint arXiv:2612.29115},
+        year={2026}
+      }
+    authors: "Yu Lu, Lixin Zou, Jane Xi, 🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Haiming Xu, Dujun Qing, Yangqi Chen, Hui Xu, Qiaolin Xia, Yi Zhang, Qianwen Ma, Shuang Zeng, Wen Wang, Zuowei Zhu, Anfeng Cheng, Fuyong Zhu, Reeds Li, Hao Wang, Haijin Liang, Haibo Shi.【2026.12】"
+    conference_short: Technical Report
+    conference: Technical Report
+    image: "images/paper_overview/Yuanbao_Search.png"
+    arxiv: "https://arxiv.org/pdf/2612.29115"
+    huggingface_paper: 
+    internship: "tencent,yuanbao"
+    citations: 0
+    citations_url:
+    website: ""
+
   - title: "AdaTutoRank: Learning to Rerank Document Sets via Adaptive Tutoring Optimization for RAG and Deep Research"
     bibtex: |
     authors: "🧑‍💻 <strong><u>Kailin Jiang</u></strong>, Lei Liu, Jian Xi, Yangqi Chen, Hui Xu, Hongwei Zhao,  Bin Li, Yu Lu, Haibo Shi.【2026.09】"

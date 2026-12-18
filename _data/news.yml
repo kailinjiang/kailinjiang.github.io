@@ -1,5 +1,7 @@
 # News 列表：每条 line 为一条新闻的 Markdown 正文（与原先 about.md 中 `- **日期**: ...` 一致，不含行首 `- `）
 - line: |-
+    **2026.12**: &nbsp;📣📣 <strong style="color: #990000;">Yuanbao AI Search</strong> <img src="images/logos/organizations/tencent-color.svg" alt="Tencent" style="height:24px; vertical-align:middle; margin-right:6px;"><img src="images/logos/organizations/yuanbao-color.svg" alt="Yuanbao" style="height:24px; vertical-align:middle; margin-right:6px;">Technical Report is now available! 🔍🔍 [**Yuanbao Search Technical Report**](https://arxiv.org/pdf/2612.29115)!
+- line: |-
     **2026.12**: &nbsp;🎉🎉 One paper have been accepted by <img src="./images/logos/conferences/AAAI.png" alt="AAAI" style="height:28px; vertical-align:middle; margin-right:6px;"> <strong style="color: #990000;">AAAI 2027</strong>! 🔍🔍 <a href='https://arxiv.org/pdf/2607.24280'>Multi-Agent Protocol Distillation</a>!
 - line: |-
     **2026.11**: &nbsp;🎉🎉 One paper have been accepted by <strong style="color: #990000;">Scientific Data</strong> (IF=9.3, Top Journal)! 📖📖 <a href='https://www.nature.com/articles/s41597-026-08838-0'>Multimodal Generation and Reasoning Benchmark</a>!
