@@ -137,15 +137,20 @@ Currently, I am doing my internship in <strong><a class="entity-link" href="http
   function setNewsScrollWindowHeight() {
     var container = document.querySelector('.news .scroll-window');
     if (!container) return;
-    var firstLi = container.querySelector('li');
-    if (!firstLi) return; // fallback to CSS default max-height
-    var liRect = firstLi.getBoundingClientRect();
-    var liStyle = window.getComputedStyle(firstLi);
-    var marginTop = parseFloat(liStyle.marginTop) || 0;
-    var marginBottom = parseFloat(liStyle.marginBottom) || 0;
-    var perItem = liRect.height + (marginTop + marginBottom);
-    var target = perItem * 7; // show 5 items; rest via scroll
-    container.style.maxHeight = target + 'px';
+    var items = container.querySelectorAll('li');
+    if (!items.length) return; // fallback to CSS default max-height
+    var total = 0;
+    var count = Math.min(items.length, 5);
+    for (var i = 0; i < count; i++) {
+      var liRect = items[i].getBoundingClientRect();
+      var liStyle = window.getComputedStyle(items[i]);
+      var marginTop = parseFloat(liStyle.marginTop) || 0;
+      var marginBottom = parseFloat(liStyle.marginBottom) || 0;
+      total += liRect.height + marginTop + marginBottom;
+    }
+    var cStyle = window.getComputedStyle(container);
+    var pad = (parseFloat(cStyle.paddingTop) || 0) + (parseFloat(cStyle.paddingBottom) || 0);
+    container.style.maxHeight = (total + pad) + 'px'; // show first 5 items; rest via scroll
   }
   function onReady(fn) {
     if (document.readyState === 'loading') {
